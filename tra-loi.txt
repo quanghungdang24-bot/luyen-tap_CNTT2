@@ -1,0 +1,18 @@
+Họ tên: Đặng Quang Hưng
+Mã sinh viên: D26DTCN135
+Lớp: CNTT2
+Mã đề A
+
+Câu 1
+- Vì liên kết với đường dẫn css đang bị sai.
+- `<link rel="stylesheet" href="css/style.css">`
+- Có còn màu vì đây là css inline, nhưng muốn lưu lâu dài ta nên sử dụng External.
+Câu 2
+- `http://127.0.0.1:3000/tim?buoi=sang`
+- Thêm name cho input có value là "anh pho" và sửa id thành "tu".
+- Sửa method từ "get" sang "post"
+- Thiếu id
+Câu 3
+- Chữ A có màu "teal", vì chữ A nhận thuộc tính css từ class, giá trị của class lớn hơn thẻ.
+- Chữ B có màu "purple", thuộc tính css của `p` là màu `purple`.
+- Thêm id cho chữ A, sau đó đặt id đó có thuộc tính màu navy.
